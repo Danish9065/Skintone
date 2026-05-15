@@ -1,0 +1,3 @@
+image_path,tone_label,undertone_label,lighting_label,quality_label,notes
+photos/sample1.jpg,medium,warm,natural,good,""
+photos/sample2.jpg,deep,unknown,warm_indoor,usable,"heavy shadow on left side"

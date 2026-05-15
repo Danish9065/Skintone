@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+.env
+.env.*
+!.env.example
+training/datasets/
+training/labels.csv
+training/features.csv
+training/metrics.json
+public/models/undertone_classifier_v1.onnx
+public/models/undertone_classifier_v1.labels.json
+SkinToneClassifier/

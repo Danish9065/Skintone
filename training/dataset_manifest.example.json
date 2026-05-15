@@ -1,0 +1,32 @@
+{
+  "datasets": [
+    {
+      "id": "roboflow-skin-undertone-classification",
+      "name": "skin-undertone-classification",
+      "source_url": "https://universe.roboflow.com/undertone-too4s/skin-undertone-classification",
+      "license": "CC BY 4.0",
+      "allowed_use": "Prototype undertone model only; keep attribution records and validate with consented labeled photos before production claims.",
+      "classes": ["warm", "cool", "neutral"],
+      "known_gaps": [
+        "No olive class",
+        "No published labeling methodology",
+        "No production validation set",
+        "Open data should not be treated as consented product validation"
+      ],
+      "image_count": 1155,
+      "attribution": "skin-undertone-classification Dataset by undertone, Roboflow Universe, CC BY 4.0"
+    }
+  ],
+  "excluded_datasets": [
+    {
+      "name": "Fitzpatrick17k",
+      "source_url": "https://github.com/mattgroh/fitzpatrick17k",
+      "reason": "Clinical dermatology data, Fitzpatrick labels are not undertone labels, and license is CC BY-NC-SA 3.0."
+    },
+    {
+      "name": "MST-E / Monk Skin Tone Examples",
+      "source_url": "https://arxiv.org/abs/2305.09073",
+      "reason": "Useful for skin tone annotation research, but not a warm/cool/neutral undertone dataset."
+    }
+  ]
+}

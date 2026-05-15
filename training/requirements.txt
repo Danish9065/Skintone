@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+skl2onnx
+onnx
+onnxruntime
+Pillow
+scikit-image
+matplotlib

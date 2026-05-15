@@ -1,0 +1,40 @@
+{
+  "name": "aurapalette",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc -b",
+    "models:download": "node --experimental-strip-types scripts/download-models.ts",
+    "training:prepare": "python3 training/prepare_dataset.py",
+    "training:extract": "python3 training/extract_features.py",
+    "training:stone-audit": "python3 training/stone_tone_audit.py",
+    "training:train": "python3 training/train.py",
+    "training:evaluate": "python3 training/evaluate.py",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.35",
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "onnxruntime-web": "^1.26.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "latest",
+    "@testing-library/react": "latest",
+    "@testing-library/user-event": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "jsdom": "latest",
+    "vitest": "latest"
+  }
+}
