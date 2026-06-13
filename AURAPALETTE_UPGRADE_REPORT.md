@@ -35,9 +35,9 @@
 - MediaPipe worker execution is risky; keep MediaPipe on the main thread unless proven safe.
 - This folder is not a git repository, so this report is the durable change ledger.
 
-**Changed files:** `aurapalette_codex_master_prompt.md`, `AURAPALETTE_UPGRADE_REPORT.md`.
+**Changed files:** `AURAPALETTE_UPGRADE_REPORT.md`.
 
-**Commands run:** copied the master prompt into the project root and inspected source/config files.
+**Commands run:** inspected source and configuration files.
 
 **Build/test status:** not run in Phase 0 because no runtime code changed.
 
@@ -316,7 +316,6 @@
 **Completed phases:** Phases 0 through 13.
 
 **Files created:**
-- `aurapalette_codex_master_prompt.md`
 - `src/ml/modelMeta.ts`
 - `src/ml/featureSchema.ts`
 - `src/utils/perfTimer.ts`
